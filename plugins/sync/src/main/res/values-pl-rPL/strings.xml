@@ -103,6 +103,17 @@
     <string name="tizen">Samsung Tizen</string>
     <string name="tizen_short">TIZ</string>
     <string name="tizen_description">Transmisja danych do Samsung-owej aplikacji G-Watch Wear (Tinzen OS)</string>
+    <!-- External broadcast -->
+    <string name="external_broadcast">Aplikacje zewnętrzne</string>
+    <string name="external_broadcast_short">EXT</string>
+    <string name="external_broadcast_description">Nadawanie danych do skonfigurowanych aplikacji zewnętrznych</string>
+    <string name="external_broadcast_enable_title">Włącz nadawanie</string>
+    <string name="external_broadcast_receivers_title">Odbiorcy</string>
+    <string name="external_broadcast_receivers_summary">Lista pakietów lub komponentów oddzielona przecinkami, spacjami albo nowymi liniami</string>
+    <string name="external_broadcast_receivers_message">Wpisz pakiety lub komponenty odbiorców, np. com.example.app albo com.example.app/.Receiver</string>
+    <string name="external_broadcast_glucose_title">Glikemia</string>
+    <string name="external_broadcast_device_status_title">Status urządzenia</string>
+    <string name="external_broadcast_treatments_title">Wpisy terapii</string>
     <!-- GarminPlugin -->
     <string name="garmin">Garmin</string>
     <string name="garmin_description">Połączenie z urządzeniem Garmin (Fenix, Edge, …)</string>
