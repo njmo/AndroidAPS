@@ -35,4 +35,7 @@ internal interface DeviceStatusDao {
     // for WS we need 1 record only
     @Query("SELECT * FROM $TABLE_DEVICE_STATUS WHERE id > :id AND nightscoutId IS NULL ORDER BY id ASC limit 1")
     fun getNextModifiedOrNewAfter(id: Long): Maybe<DeviceStatus>
+
+    @Query("SELECT * FROM $TABLE_DEVICE_STATUS WHERE id > :id ORDER BY id ASC limit 1")
+    fun getNextAfter(id: Long): Maybe<DeviceStatus>
 }

@@ -654,6 +654,10 @@ class AppRepository @Inject internal constructor(
         database.deviceStatusDao.getNextModifiedOrNewAfter(id)
             .subscribeOn(Schedulers.io())
 
+    fun getNextDeviceStatusAfter(id: Long): Maybe<DeviceStatus> =
+        database.deviceStatusDao.getNextAfter(id)
+            .subscribeOn(Schedulers.io())
+
     fun getLastDeviceStatusId(): Long? =
         database.deviceStatusDao.getLastId()
 

@@ -1197,6 +1197,8 @@ interface PersistenceLayer {
      */
     fun getNextSyncElementDeviceStatus(id: Long): Maybe<DS>
 
+    fun getNextDeviceStatusAfter(id: Long): Maybe<DS>
+
     /**
      * Get record with highest id
      *
