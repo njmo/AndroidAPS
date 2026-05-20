@@ -1720,6 +1720,9 @@ class PersistenceLayerImpl @Inject constructor(
     override fun getNextSyncElementDeviceStatus(id: Long): Maybe<DS> =
         repository.getNextSyncElementDeviceStatus(id).map { it.fromDb() }
 
+    override fun getNextDeviceStatusAfter(id: Long): Maybe<DS> =
+        repository.getNextDeviceStatusAfter(id).map { it.fromDb() }
+
     override fun getLastDeviceStatusId(): Long? = repository.getLastDeviceStatusId()
 
     override fun insertDeviceStatus(deviceStatus: DS) {
