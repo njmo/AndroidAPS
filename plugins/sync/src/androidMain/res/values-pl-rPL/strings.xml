@@ -321,4 +321,15 @@
     <string name="a11y_otp_qr_code">Kod QR do konfiguracji haseł jednorazowych</string>
     <string name="permission_sms_title">SMS</string>
     <string name="permission_sms_description">Aplikacja potrzebuje uprawnienia SMS do zdalnego sterowania za pomocą wiadomości tekstowych.</string>
+    <!-- External broadcast -->
+    <string name="external_broadcast">Aplikacje zewnętrzne</string>
+    <string name="external_broadcast_short">EXT</string>
+    <string name="external_broadcast_description">Nadawanie danych do skonfigurowanych aplikacji zewnętrznych</string>
+    <string name="external_broadcast_enable_title">Włącz nadawanie</string>
+    <string name="external_broadcast_receivers_title">Odbiorcy</string>
+    <string name="external_broadcast_receivers_summary">Lista pakietów lub komponentów oddzielona przecinkami, spacjami albo nowymi liniami</string>
+    <string name="external_broadcast_receivers_message">Wpisz pakiety lub komponenty odbiorców, np. com.example.app albo com.example.app/.Receiver</string>
+    <string name="external_broadcast_glucose_title">Glikemia</string>
+    <string name="external_broadcast_device_status_title">Status urządzenia</string>
+    <string name="external_broadcast_treatments_title">Wpisy terapii</string>
 </resources>

@@ -337,4 +337,15 @@
     <string name="permission_sms_title">SMS</string>
     <string name="permission_sms_description">Application needs SMS permission for remote control via text messages</string>
 
+    <!-- External broadcast -->
+    <string name="external_broadcast">External apps</string>
+    <string name="external_broadcast_short">EXT</string>
+    <string name="external_broadcast_description">Broadcast data to configured external apps</string>
+    <string name="external_broadcast_enable_title">Enable broadcasts</string>
+    <string name="external_broadcast_receivers_title">Receivers</string>
+    <string name="external_broadcast_receivers_summary">Comma, space, or newline separated package/component list</string>
+    <string name="external_broadcast_receivers_message">Enter receiver packages or components, for example com.example.app or com.example.app/.Receiver</string>
+    <string name="external_broadcast_glucose_title">Glucose</string>
+    <string name="external_broadcast_device_status_title">Device status</string>
+    <string name="external_broadcast_treatments_title">Treatments</string>
 </resources>
